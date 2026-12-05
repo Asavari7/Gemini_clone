@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode"> <!-- Starts in Dark Mode -->
+
+    <div class="app-container">
+        <!-- Header with Controls -->
+        <header>
+            <div class="logo">Gemini <span>Clone</span></div>
+            <div class="header-actions">
+                <button id="themeToggle" class="icon-btn">🌓 Mode</button>
+                <button id="clearBtn" class="icon-btn">🗑️ Clear</button>
+                <!-- Inside your .input-wrapper -->
+                <button id="videoBtn" title="Generate Video" class="icon-btn" style="background: none; border: none; cursor: pointer; font-size: 20px;">🎥</button>
+                <button id="imageBtn" title="Generate Image" class="icon-btn" style="background: none; border: none; cursor: pointer; font-size: 20px;">🖼️</button>
+            </div>
+        </header>
+
+        <!-- Chat Area -->
+        <main id="chatContainer">
+            <div id="greeting" class="greeting">
+                <h1><span>Hello, Dev.</span></h1>
+                <h3>How can I help you today?</h3>
+            </div>
+            <div id="chatDisplay"></div>
+        </main>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <div class="input-wrapper">
+                <input type="text" id="userInput" placeholder="Enter a prompt here...">
+                <button id="sendBtn">➤</button>
+            </div>
+            <p class="footer-text">Gemini can make mistakes. Check important info. See Cookie Preferences..</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
